@@ -1,16 +1,4 @@
 {
-  "564721": {
-    "key": "564721",
-    "date": "2026-11-30",
-    "movie": "The Further Mis-Adventures of Cliff Booth (IMAX LASER)",
-    "venue": "Lido IMAX",
-    "time": "10:30",
-    "seats_available": 410,
-    "seats_total": 413,
-    "availability_pct": 99.3,
-    "status": "Available",
-    "booking_url": "https://shaw.sg/showtimes/564721"
-  },
   "564715": {
     "key": "564715",
     "date": "2026-11-30",
