@@ -1,16 +1,4 @@
 {
-  "564699": {
-    "key": "564699",
-    "date": "2026-11-30",
-    "movie": "The Further Mis-Adventures of Cliff Booth (IMAX LASER)",
-    "venue": "Lido IMAX",
-    "time": "16:50",
-    "seats_available": 400,
-    "seats_total": 413,
-    "availability_pct": 96.9,
-    "status": "Available",
-    "booking_url": "https://shaw.sg/showtimes/564699"
-  },
   "564695": {
     "key": "564695",
     "date": "2026-11-30",
@@ -617,9 +605,9 @@
     "movie": "Dune: Part Three",
     "venue": "Lido IMAX",
     "time": "21:20",
-    "seats_available": 234,
+    "seats_available": 232,
     "seats_total": 413,
-    "availability_pct": 56.7,
+    "availability_pct": 56.2,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/566907"
   },
@@ -725,9 +713,9 @@
     "movie": "Dune: Part Three",
     "venue": "Lido IMAX",
     "time": "11:05",
-    "seats_available": 307,
+    "seats_available": 309,
     "seats_total": 413,
-    "availability_pct": 74.3,
+    "availability_pct": 74.8,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/566937"
   },
