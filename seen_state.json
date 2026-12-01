@@ -5,9 +5,9 @@
     "movie": "The Further Mis-Adventures of Cliff Booth (IMAX LASER)",
     "venue": "Lido IMAX",
     "time": "10:30",
-    "seats_available": 395,
+    "seats_available": 413,
     "seats_total": 413,
-    "availability_pct": 95.6,
+    "availability_pct": 100.0,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/564719"
   },
@@ -371,6 +371,18 @@
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/563180"
   },
+  "568517": {
+    "key": "568517",
+    "date": "2026-12-15",
+    "movie": "The DUNE Trilogy IMAX Marathon",
+    "venue": "Lido IMAX",
+    "time": "08:20",
+    "seats_available": 293,
+    "seats_total": 413,
+    "availability_pct": 70.9,
+    "status": "Available",
+    "booking_url": "https://shaw.sg/showtimes/568517"
+  },
   "563169": {
     "key": "563169",
     "date": "2026-12-15",
@@ -641,9 +653,9 @@
     "movie": "Dune: Part Three",
     "venue": "Lido IMAX",
     "time": "14:30",
-    "seats_available": 222,
+    "seats_available": 224,
     "seats_total": 413,
-    "availability_pct": 53.8,
+    "availability_pct": 54.2,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/566935"
   },
@@ -713,9 +725,9 @@
     "movie": "Dune: Part Three",
     "venue": "Lido IMAX",
     "time": "14:30",
-    "seats_available": 245,
+    "seats_available": 242,
     "seats_total": 413,
-    "availability_pct": 59.3,
+    "availability_pct": 58.6,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/566939"
   },
@@ -749,9 +761,9 @@
     "movie": "Dune: Part Three",
     "venue": "Lido IMAX",
     "time": "00:45",
-    "seats_available": 387,
+    "seats_available": 386,
     "seats_total": 413,
-    "availability_pct": 93.7,
+    "availability_pct": 93.5,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/566912"
   },
@@ -869,9 +881,9 @@
     "movie": "Dune: Part Three",
     "venue": "Lido IMAX",
     "time": "17:55",
-    "seats_available": 360,
+    "seats_available": 358,
     "seats_total": 413,
-    "availability_pct": 87.2,
+    "availability_pct": 86.7,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/566903"
   },
