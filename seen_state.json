@@ -1,16 +1,4 @@
 {
-  "564708": {
-    "key": "564708",
-    "date": "2026-12-02",
-    "movie": "The Further Mis-Adventures of Cliff Booth (IMAX LASER)",
-    "venue": "Lido IMAX",
-    "time": "13:40",
-    "seats_available": 395,
-    "seats_total": 413,
-    "availability_pct": 95.6,
-    "status": "Available",
-    "booking_url": "https://shaw.sg/showtimes/564708"
-  },
   "564701": {
     "key": "564701",
     "date": "2026-12-02",
@@ -65,9 +53,9 @@
     "movie": "Godzilla Minus Zero [JPN]",
     "venue": "Lido IMAX",
     "time": "17:15",
-    "seats_available": 397,
+    "seats_available": 401,
     "seats_total": 413,
-    "availability_pct": 96.1,
+    "availability_pct": 97.1,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/569507"
   },
@@ -701,9 +689,9 @@
     "movie": "Dune: Part Three",
     "venue": "Lido IMAX",
     "time": "14:40",
-    "seats_available": 230,
+    "seats_available": 228,
     "seats_total": 413,
-    "availability_pct": 55.7,
+    "availability_pct": 55.2,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/563168"
   },
@@ -893,9 +881,9 @@
     "movie": "Dune: Part Three",
     "venue": "Lido IMAX",
     "time": "07:40",
-    "seats_available": 360,
+    "seats_available": 358,
     "seats_total": 413,
-    "availability_pct": 87.2,
+    "availability_pct": 86.7,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/566923"
   },
