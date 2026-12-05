@@ -1,25 +1,13 @@
 {
-  "569490": {
-    "key": "569490",
-    "date": "2026-12-05",
-    "movie": "The Further Mis-Adventures of Cliff Booth (IMAX LASER)",
-    "venue": "Lido IMAX",
-    "time": "14:05",
-    "seats_available": 355,
-    "seats_total": 413,
-    "availability_pct": 86.0,
-    "status": "Available",
-    "booking_url": "https://shaw.sg/showtimes/569490"
-  },
   "569501": {
     "key": "569501",
     "date": "2026-12-05",
     "movie": "Godzilla Minus Zero [JPN]",
     "venue": "Lido IMAX",
     "time": "17:15",
-    "seats_available": 308,
+    "seats_available": 307,
     "seats_total": 413,
-    "availability_pct": 74.6,
+    "availability_pct": 74.3,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/569501"
   },
@@ -29,9 +17,9 @@
     "movie": "Ramayana: Rise of a Legend  [HINDI]",
     "venue": "Lido IMAX",
     "time": "20:20",
-    "seats_available": 264,
+    "seats_available": 254,
     "seats_total": 308,
-    "availability_pct": 85.7,
+    "availability_pct": 82.5,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/569493"
   },
@@ -341,9 +329,9 @@
     "movie": "Dune Part Two (Re-Issue)",
     "venue": "Lido IMAX",
     "time": "13:35",
-    "seats_available": 332,
+    "seats_available": 330,
     "seats_total": 413,
-    "availability_pct": 80.4,
+    "availability_pct": 79.9,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/563175"
   },
@@ -701,9 +689,9 @@
     "movie": "Dune: Part Three",
     "venue": "Lido IMAX",
     "time": "17:55",
-    "seats_available": 216,
+    "seats_available": 213,
     "seats_total": 413,
-    "availability_pct": 52.3,
+    "availability_pct": 51.6,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/566919"
   },
