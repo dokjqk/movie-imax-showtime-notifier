@@ -53,9 +53,9 @@
     "movie": "Godzilla Minus Zero [JPN]",
     "venue": "Lido IMAX",
     "time": "17:15",
-    "seats_available": 335,
+    "seats_available": 331,
     "seats_total": 413,
-    "availability_pct": 81.1,
+    "availability_pct": 80.1,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/569489"
   },
@@ -605,9 +605,9 @@
     "movie": "Dune: Part Three",
     "venue": "Lido IMAX",
     "time": "17:55",
-    "seats_available": 227,
+    "seats_available": 224,
     "seats_total": 413,
-    "availability_pct": 55.0,
+    "availability_pct": 54.2,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/566916"
   },
