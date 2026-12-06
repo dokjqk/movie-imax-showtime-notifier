@@ -1,16 +1,4 @@
 {
-  "569497": {
-    "key": "569497",
-    "date": "2026-12-06",
-    "movie": "Ramayana: Rise of a Legend  [HINDI]",
-    "venue": "Lido IMAX",
-    "time": "20:20",
-    "seats_available": 276,
-    "seats_total": 308,
-    "availability_pct": 89.6,
-    "status": "Available",
-    "booking_url": "https://shaw.sg/showtimes/569497"
-  },
   "569510": {
     "key": "569510",
     "date": "2026-12-07",
@@ -101,9 +89,9 @@
     "movie": "Ramayana: Rise of a Legend  [HINDI]",
     "venue": "Lido IMAX",
     "time": "20:20",
-    "seats_available": 298,
+    "seats_available": 295,
     "seats_total": 308,
-    "availability_pct": 96.8,
+    "availability_pct": 95.8,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/569508"
   },
@@ -401,9 +389,9 @@
     "movie": "The DUNE Trilogy IMAX Marathon",
     "venue": "Lido IMAX",
     "time": "08:20",
-    "seats_available": 210,
+    "seats_available": 211,
     "seats_total": 413,
-    "availability_pct": 50.8,
+    "availability_pct": 51.1,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/568517"
   },
@@ -545,9 +533,9 @@
     "movie": "Dune: Part Three",
     "venue": "Lido IMAX",
     "time": "17:55",
-    "seats_available": 210,
+    "seats_available": 206,
     "seats_total": 413,
-    "availability_pct": 50.8,
+    "availability_pct": 49.9,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/566916"
   },
