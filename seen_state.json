@@ -5,9 +5,9 @@
     "movie": "Ramayana: Rise of a Legend  [HINDI]",
     "venue": "Lido IMAX",
     "time": "20:20",
-    "seats_available": 287,
+    "seats_available": 286,
     "seats_total": 308,
-    "availability_pct": 93.2,
+    "availability_pct": 92.9,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/569499"
   },
@@ -545,9 +545,9 @@
     "movie": "Dune: Part Three",
     "venue": "Lido IMAX",
     "time": "11:05",
-    "seats_available": 311,
+    "seats_available": 310,
     "seats_total": 413,
-    "availability_pct": 75.3,
+    "availability_pct": 75.1,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/566920"
   },
