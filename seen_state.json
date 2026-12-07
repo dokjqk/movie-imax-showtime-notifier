@@ -377,9 +377,9 @@
     "movie": "The DUNE Trilogy IMAX Marathon",
     "venue": "Lido IMAX",
     "time": "08:20",
-    "seats_available": 203,
+    "seats_available": 202,
     "seats_total": 413,
-    "availability_pct": 49.2,
+    "availability_pct": 48.9,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/568517"
   },
@@ -857,9 +857,9 @@
     "movie": "Dune: Part Three",
     "venue": "Lido IMAX",
     "time": "11:05",
-    "seats_available": 352,
+    "seats_available": 351,
     "seats_total": 413,
-    "availability_pct": 85.2,
+    "availability_pct": 85.0,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/566930"
   },
