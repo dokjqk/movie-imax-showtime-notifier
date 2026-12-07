@@ -1,52 +1,4 @@
 {
-  "569505": {
-    "key": "569505",
-    "date": "2026-12-06",
-    "movie": "Ramayana: Rise of a Legend  [HINDI]",
-    "venue": "Lido IMAX",
-    "time": "10:00",
-    "seats_available": 278,
-    "seats_total": 308,
-    "availability_pct": 90.3,
-    "status": "Available",
-    "booking_url": "https://shaw.sg/showtimes/569505"
-  },
-  "569496": {
-    "key": "569496",
-    "date": "2026-12-06",
-    "movie": "The Further Mis-Adventures of Cliff Booth (IMAX LASER)",
-    "venue": "Lido IMAX",
-    "time": "14:05",
-    "seats_available": 338,
-    "seats_total": 413,
-    "availability_pct": 81.8,
-    "status": "Available",
-    "booking_url": "https://shaw.sg/showtimes/569496"
-  },
-  "569489": {
-    "key": "569489",
-    "date": "2026-12-06",
-    "movie": "Godzilla Minus Zero [JPN]",
-    "venue": "Lido IMAX",
-    "time": "17:15",
-    "seats_available": 274,
-    "seats_total": 413,
-    "availability_pct": 66.3,
-    "status": "Available",
-    "booking_url": "https://shaw.sg/showtimes/569489"
-  },
-  "569497": {
-    "key": "569497",
-    "date": "2026-12-06",
-    "movie": "Ramayana: Rise of a Legend  [HINDI]",
-    "venue": "Lido IMAX",
-    "time": "20:20",
-    "seats_available": 276,
-    "seats_total": 308,
-    "availability_pct": 89.6,
-    "status": "Available",
-    "booking_url": "https://shaw.sg/showtimes/569497"
-  },
   "569510": {
     "key": "569510",
     "date": "2026-12-07",
@@ -89,9 +41,9 @@
     "movie": "Ramayana: Rise of a Legend  [HINDI]",
     "venue": "Lido IMAX",
     "time": "20:20",
-    "seats_available": 291,
+    "seats_available": 290,
     "seats_total": 308,
-    "availability_pct": 94.5,
+    "availability_pct": 94.2,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/569499"
   },
@@ -521,9 +473,9 @@
     "movie": "Dune: Part Three",
     "venue": "Lido IMAX",
     "time": "21:20",
-    "seats_available": 132,
+    "seats_available": 130,
     "seats_total": 413,
-    "availability_pct": 32.0,
+    "availability_pct": 31.5,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/563186"
   },
