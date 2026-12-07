@@ -65,9 +65,9 @@
     "movie": "The Further Mis-Adventures of Cliff Booth (IMAX LASER)",
     "venue": "Lido IMAX",
     "time": "14:05",
-    "seats_available": 396,
+    "seats_available": 395,
     "seats_total": 413,
-    "availability_pct": 95.9,
+    "availability_pct": 95.6,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/569488"
   },
@@ -77,9 +77,9 @@
     "movie": "Godzilla Minus Zero [JPN]",
     "venue": "Lido IMAX",
     "time": "17:15",
-    "seats_available": 385,
+    "seats_available": 389,
     "seats_total": 413,
-    "availability_pct": 93.2,
+    "availability_pct": 94.2,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/569513"
   },
