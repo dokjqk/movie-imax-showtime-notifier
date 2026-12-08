@@ -5,9 +5,9 @@
     "movie": "Godzilla Minus Zero [JPN]",
     "venue": "Lido IMAX",
     "time": "17:15",
-    "seats_available": 362,
+    "seats_available": 370,
     "seats_total": 413,
-    "availability_pct": 87.7,
+    "availability_pct": 89.6,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/569513"
   },
@@ -17,9 +17,9 @@
     "movie": "Ramayana: Rise of a Legend  [HINDI]",
     "venue": "Lido IMAX",
     "time": "20:20",
-    "seats_available": 283,
+    "seats_available": 281,
     "seats_total": 308,
-    "availability_pct": 91.9,
+    "availability_pct": 91.2,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/569508"
   },
