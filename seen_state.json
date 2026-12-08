@@ -5,9 +5,9 @@
     "movie": "The Further Mis-Adventures of Cliff Booth (IMAX LASER)",
     "venue": "Lido IMAX",
     "time": "14:05",
-    "seats_available": 388,
+    "seats_available": 389,
     "seats_total": 413,
-    "availability_pct": 93.9,
+    "availability_pct": 94.2,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/569488"
   },
@@ -521,9 +521,9 @@
     "movie": "Dune: Part Three",
     "venue": "Lido IMAX",
     "time": "11:05",
-    "seats_available": 310,
+    "seats_available": 308,
     "seats_total": 413,
-    "availability_pct": 75.1,
+    "availability_pct": 74.6,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/566920"
   },
