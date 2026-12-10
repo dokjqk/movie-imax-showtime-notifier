@@ -257,9 +257,9 @@
     "movie": "Dune: Part Three",
     "venue": "Lido IMAX",
     "time": "14:40",
-    "seats_available": 178,
+    "seats_available": 174,
     "seats_total": 413,
-    "availability_pct": 43.1,
+    "availability_pct": 42.1,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/563168"
   },
