@@ -1,16 +1,4 @@
 {
-  "563174": {
-    "key": "563174",
-    "date": "2026-12-11",
-    "movie": "Dune (Re-issue)",
-    "venue": "Lido IMAX",
-    "time": "23:10",
-    "seats_available": 390,
-    "seats_total": 413,
-    "availability_pct": 94.4,
-    "status": "Available",
-    "booking_url": "https://shaw.sg/showtimes/563174"
-  },
   "563187": {
     "key": "563187",
     "date": "2026-12-12",
@@ -248,7 +236,7 @@
     "seats_available": 102,
     "seats_total": 413,
     "availability_pct": 24.7,
-    "status": "Available",
+    "status": "Selling Fast",
     "booking_url": "https://shaw.sg/showtimes/563167"
   },
   "563186": {
