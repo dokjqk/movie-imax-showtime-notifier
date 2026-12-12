@@ -1,16 +1,4 @@
 {
-  "563161": {
-    "key": "563161",
-    "date": "2026-12-12",
-    "movie": "Dune Part Two (Re-Issue)",
-    "venue": "Lido IMAX",
-    "time": "21:00",
-    "seats_available": 312,
-    "seats_total": 413,
-    "availability_pct": 75.5,
-    "status": "Available",
-    "booking_url": "https://shaw.sg/showtimes/563161"
-  },
   "563179": {
     "key": "563179",
     "date": "2026-12-13",
@@ -41,9 +29,9 @@
     "movie": "Dune Part Two (Re-Issue)",
     "venue": "Lido IMAX",
     "time": "13:35",
-    "seats_available": 297,
+    "seats_available": 293,
     "seats_total": 413,
-    "availability_pct": 71.9,
+    "availability_pct": 70.9,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/563171"
   },
@@ -689,9 +677,9 @@
     "movie": "Dune: Part Three",
     "venue": "Lido IMAX",
     "time": "14:30",
-    "seats_available": 287,
+    "seats_available": 286,
     "seats_total": 413,
-    "availability_pct": 69.5,
+    "availability_pct": 69.2,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/566917"
   },
