@@ -1,16 +1,4 @@
 {
-  "563164": {
-    "key": "563164",
-    "date": "2026-12-14",
-    "movie": "Dune Part Two (Re-Issue)",
-    "venue": "Lido IMAX",
-    "time": "13:35",
-    "seats_available": 329,
-    "seats_total": 413,
-    "availability_pct": 79.7,
-    "status": "Available",
-    "booking_url": "https://shaw.sg/showtimes/563164"
-  },
   "563176": {
     "key": "563176",
     "date": "2026-12-14",
@@ -77,9 +65,9 @@
     "movie": "Dune: Part Three",
     "venue": "Lido IMAX",
     "time": "08:00",
-    "seats_available": 250,
+    "seats_available": 249,
     "seats_total": 413,
-    "availability_pct": 60.5,
+    "availability_pct": 60.3,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/563178"
   },
@@ -101,9 +89,9 @@
     "movie": "Dune: Part Three",
     "venue": "Lido IMAX",
     "time": "14:40",
-    "seats_available": 145,
+    "seats_available": 147,
     "seats_total": 413,
-    "availability_pct": 35.1,
+    "availability_pct": 35.6,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/563168"
   },
@@ -269,9 +257,9 @@
     "movie": "Dune: Part Three",
     "venue": "Lido IMAX",
     "time": "21:20",
-    "seats_available": 90,
+    "seats_available": 88,
     "seats_total": 413,
-    "availability_pct": 21.8,
+    "availability_pct": 21.3,
     "status": "Selling Fast",
     "booking_url": "https://shaw.sg/showtimes/566907"
   },
@@ -305,9 +293,9 @@
     "movie": "Dune: Part Three",
     "venue": "Lido IMAX",
     "time": "11:05",
-    "seats_available": 131,
+    "seats_available": 130,
     "seats_total": 413,
-    "availability_pct": 31.7,
+    "availability_pct": 31.5,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/566929"
   },
@@ -533,9 +521,9 @@
     "movie": "Dune: Part Three",
     "venue": "Lido IMAX",
     "time": "14:30",
-    "seats_available": 276,
+    "seats_available": 277,
     "seats_total": 413,
-    "availability_pct": 66.8,
+    "availability_pct": 67.1,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/566924"
   },
