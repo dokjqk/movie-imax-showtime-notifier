@@ -1,16 +1,4 @@
 {
-  "568517": {
-    "key": "568517",
-    "date": "2026-12-15",
-    "movie": "The DUNE Trilogy IMAX Marathon",
-    "venue": "Lido IMAX",
-    "time": "08:20",
-    "seats_available": 133,
-    "seats_total": 413,
-    "availability_pct": 32.2,
-    "status": "Available",
-    "booking_url": "https://shaw.sg/showtimes/568517"
-  },
   "563169": {
     "key": "563169",
     "date": "2026-12-15",
@@ -65,9 +53,9 @@
     "movie": "Dune: Part Three",
     "venue": "Lido IMAX",
     "time": "14:40",
-    "seats_available": 142,
+    "seats_available": 140,
     "seats_total": 413,
-    "availability_pct": 34.4,
+    "availability_pct": 33.9,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/563168"
   },
@@ -125,9 +113,9 @@
     "movie": "Dune: Part Three",
     "venue": "Lido IMAX",
     "time": "11:05",
-    "seats_available": 222,
+    "seats_available": 220,
     "seats_total": 413,
-    "availability_pct": 53.8,
+    "availability_pct": 53.3,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/566931"
   },
