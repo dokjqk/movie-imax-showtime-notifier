@@ -1,16 +1,4 @@
 {
-  "563169": {
-    "key": "563169",
-    "date": "2026-12-15",
-    "movie": "Dune: Part Three",
-    "venue": "Lido IMAX",
-    "time": "18:20",
-    "seats_available": 30,
-    "seats_total": 413,
-    "availability_pct": 7.3,
-    "status": "Selling Fast",
-    "booking_url": "https://shaw.sg/showtimes/563169"
-  },
   "563170": {
     "key": "563170",
     "date": "2026-12-15",
@@ -41,9 +29,9 @@
     "movie": "Dune: Part Three",
     "venue": "Lido IMAX",
     "time": "11:20",
-    "seats_available": 175,
+    "seats_available": 173,
     "seats_total": 413,
-    "availability_pct": 42.4,
+    "availability_pct": 41.9,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/563177"
   },
@@ -53,9 +41,9 @@
     "movie": "Dune: Part Three",
     "venue": "Lido IMAX",
     "time": "14:40",
-    "seats_available": 134,
+    "seats_available": 133,
     "seats_total": 413,
-    "availability_pct": 32.4,
+    "availability_pct": 32.2,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/563168"
   },
@@ -77,9 +65,9 @@
     "movie": "Dune: Part Three",
     "venue": "Lido IMAX",
     "time": "21:20",
-    "seats_available": 92,
+    "seats_available": 91,
     "seats_total": 413,
-    "availability_pct": 22.3,
+    "availability_pct": 22.0,
     "status": "Selling Fast",
     "booking_url": "https://shaw.sg/showtimes/563186"
   },
@@ -329,9 +317,9 @@
     "movie": "Dune: Part Three",
     "venue": "Lido IMAX",
     "time": "11:05",
-    "seats_available": 167,
+    "seats_available": 165,
     "seats_total": 413,
-    "availability_pct": 40.4,
+    "availability_pct": 40.0,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/566937"
   },
@@ -353,9 +341,9 @@
     "movie": "Dune: Part Three",
     "venue": "Lido IMAX",
     "time": "17:55",
-    "seats_available": 121,
+    "seats_available": 119,
     "seats_total": 413,
-    "availability_pct": 29.3,
+    "availability_pct": 28.8,
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/566902"
   },
