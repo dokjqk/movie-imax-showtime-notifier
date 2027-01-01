@@ -71,18 +71,6 @@
     "status": "Available",
     "booking_url": "https://shaw.sg/showtimes/581844"
   },
-  "581833": {
-    "key": "581833",
-    "date": "2027-01-02",
-    "movie": "Dune: Part Three",
-    "venue": "Lido IMAX",
-    "time": "07:40",
-    "seats_available": 327,
-    "seats_total": 413,
-    "availability_pct": 79.2,
-    "status": "Available",
-    "booking_url": "https://shaw.sg/showtimes/581833"
-  },
   "581821": {
     "key": "581821",
     "date": "2027-01-02",
